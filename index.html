@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة الأسئلة التعليمية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1 >🎓 مرحبًا بك في لعبة التعليمية</h1>
+    <p style="color: rgb(236, 240, 26);">متوسطة خالد بن الوليد( بشار )</p>
+    
+
+    <div class="buttons">
+      <a href="1am.html"><button class="btn">الأولى متوسط</button></a>
+      <a href="2am.html"><button class="btn">الثانية متوسط</button></a>
+      <a href="3am.html"><button class="btn">الثالثة متوسط</button></a>
+      <a href="4am.html"><button class="btn">الرابعة متوسط</button></a>
+    </div>
+<hr>
+    <p>  اللهم إني استودعك ما حفظته وتعلمته وفهمته, فرده إلي ساعة حاجتي له </p>
+    <audio id="bgAudio" loop>
+  <source src="bg_music.mp3" type="audio/mpeg">
+</audio>
+<!-- ملف الموسيقى الصحيح 
+<div class="sound-controls">
+  <button id="playSound" class="sound-btn">تشغيل 🔊</button>
+  <button id="stopSound" class="sound-btn">إيقاف 🔇</button>
+</div>
+-->
+
+
+    <footer>
+      ©  لعبة الأسئلة التعليمية - فكرة اميرة بلعلمي 
+    </footer>
+  </div>
+
+  <!-- ملف الموسيقى الصحيح 
+  <audio id="bgAudio" loop>
+    <source src="bg_music.mp3" type="audio/mpeg">
+    متصفحك لا يدعم تشغيل الصوت.
+  </audio>
+-->
+  <script>
+    const bgAudio = document.getElementById("bgAudio");
+    const playBtn = document.getElementById("playSound");
+    const stopBtn = document.getElementById("stopSound");
+
+    // زر التشغيل
+    playBtn.addEventListener("click", () => {
+      bgAudio.play();
+      playBtn.classList.add("active");
+      stopBtn.classList.remove("active");
+    });
+
+    // زر الإيقاف
+    stopBtn.addEventListener("click", () => {
+      bgAudio.pause();
+      bgAudio.currentTime = 0;
+      stopBtn.classList.add("active");
+      playBtn.classList.remove("active");
+    });
+  </script>
+
+<script src="music.js"></script>
+
+
+</body>
+</html>
